@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:15:16Z",
+  "updatedAt": "2026-12-07T21:10:13Z",
   "sources": {
     "bot": "https://www.bot.go.tz/exchangerate/excrates",
     "crdb": "https://crdbbank.co.tz/en/forex",
@@ -2080,6 +2080,13 @@
     },
     {
       "d": "2026-12-07",
+      "crdbBuy": 2665,
+      "crdbSell": 2745,
+      "bot": 2680.8823,
+      "xe": 2679.4459948056
+    },
+    {
+      "d": "2026-12-08",
       "crdbBuy": 2665,
       "crdbSell": 2745,
       "bot": 2680.8823,
